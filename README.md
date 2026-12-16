@@ -1,4 +1,4 @@
-# Moses Wanjema — Engineering Portfolio
+# Moses Wanjema
 
 **Role Focus:** Senior Full-Stack & Cloud Software Engineer (TypeScript, Python, AWS, AI-Assisted Development)\
 **GitHub:** [github.com/Sellesta](https://github.com/Sellesta)\
