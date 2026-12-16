@@ -11,7 +11,7 @@
 
 I build full-stack web applications, backend APIs, data/analytics pipelines, and cloud-hosted services using **TypeScript, JavaScript, Python, Next.js, Django, FastAPI, Flask, PostgreSQL, and AWS**. My work spans product shipping and institutional rollouts, third-party and healthcare API integrations, containerized CI/CD workflows, production incident root-cause analysis (RCA), and AI-assisted development backed by structured code verification.
 
-> **Note for Hiring Teams & Reviewers (including brightTARS Technologies):** This portfolio organizes concrete engineering artifacts across five core areas, clearly distinguishing production/pilot systems from reference/PoC architectures and coursework labs.
+> **Note for Hiring Teams & Reviewers:** This portfolio organizes concrete engineering artifacts across five core areas, clearly distinguishing production/pilot systems from reference/PoC architectures and coursework labs.
 
 ---
 
