@@ -1,10 +1,9 @@
 # Moses Wanjema — Engineering Portfolio
 
 **Role Focus:** Senior Full-Stack & Cloud Software Engineer (TypeScript, Python, AWS, AI-Assisted Development)\
-**Location:** Nanyuki / Nairobi, Kenya\
 **GitHub:** [github.com/Sellesta](https://github.com/Sellesta)\
 **LinkedIn:** [linkedin.com/in/moses-wanjema-a43253133](https://linkedin.com/in/moses-wanjema-a43253133)\
-**Contact:** chegemoses2@gmail.com | +254 708 960 230
+
 
 ---
 
